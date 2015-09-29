@@ -10,5 +10,5 @@ Documentación de la implementación de APIs utilizando Ruby on Rails
 
 # Funcionalidades
 
-  * Autenticación
+  * [Autenticación](https://github.com/vecinorg/docs/wiki/Autenticacion-Rails)
 
