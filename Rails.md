@@ -2,7 +2,7 @@ Documentación de la implementación de APIs utilizando Ruby on Rails
 
 # Generales
 
-  * Recursos
+  * [Recursos](https://github.com/vecinorg/docs/wiki/Recursos-Rails)
   * Modelos
   * Rutas
   * Controladores
