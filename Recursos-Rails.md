@@ -1,15 +1,105 @@
-La creación de un recurso se hace de la siguiente manera
+Para la creación de recursos en nuestra API, vamos a utilizar la
+metodología **Desarrollo dirigido por Pruebas**, esta metodología
+establece que para cada unidad de software, el programador debe:  
 
-## Pruebas Unitarias
+  1. Definir primero un conjunto de pruebas de la unidad
+  2. Implementar la unidad
+  3. Verificar que la implementación de la unidad hace que las pruebas se pasen
 
-Se escriben los specs
+## Pruebas Unitarias y Modelo
 
-## Modelo
+Las Pruebas Unitarias nos permiten comprobar el correcto funcionamiento
+de un módulo de código específico por separado, en este caso el modelo
+del recurso.  
 
-se escriben los modelos que satisfagan las pruebas unitarias
+Primero generamos los archivos necesarios para escribir nuestras pruebas  
 
-## Pruebas Funcionales
+    $ rails g rspec:model Usuario
+
+Esto nos genera dos archivos: `spec/models/usuario_spec.rb` y
+`spec/factories/usuarios.rb`.  
+
+### Factories
+
+Las factories se utilizan para crear objetos que se utilizaránn en las
+pruebas.  
+
+#### Ejemplo
+
+    FactoryGirl.define do
+
+      factory :usuario_valido, class: Usuario do
+        nombre "Usuario Válido"
+        correo "usuario@correo.com"
+        reputacion 1000
+        celular "3003453234"
+        imagen "imagen.png"
+      end
+
+    end
+
+### Estructura de las Pruebas Unitarias
+
+Las Pruebas Unitarias para cualquier modelo deben verificar lo siguiente:  
+
+  * Cuando se pasan atributos válidos, el objeto es válido
+  * Cuando se pasan atributos no válidos, el objeto no es válido
+  * Los métodos de instancia y de clase funcionan como deberían
+
+#### Ejemplo
+
+    require 'rails_helper'
+
+    RSpec.describe Usuario, type: :model do
+
+      context "Atributos Válidos" do
+        it "es válido con nombre, correo y celular"
+      end
+
+      context "Atributos no Válidos" do
+        it "no es válido sin nombre"
+        it "no es válido sin correo"
+        it "no es válido sin celular"
+        it "no es válido si el correo no es único"
+        it "no es válido si la reputación es negativa"
+      end
+
+    end
+
+
+### Modelo
+
+Luego de escribir las pruebas del modelo, lo más común es que ninguna de
+estas pasen, entonces se deben hacer las implementaciones necesarias en
+el modelo para pasarlas.  
+
+Estas implementaciones generalmente son validaciones de atributos y 
+métodos de clase o de instancia.  
+
+### Ejemplo
+
+    class Usuario < ActiveRecord::Base
+      # Validaciones
+      validates_presence_of :nombre, :email, :celular
+      validates_uniqueness_of :email
+      validates :reputacion,
+           numericality: { greater_than_or_equal_to: 0, only_integer: true  }
+    end
+
+## Pruebas de Integración, Rutas, Controladores y Serializadores
 
 se escriben las pruebas funcionales
 
-.... continuar
+Se agregan las rutas
+
+    resources :usuarios,
+      except: [:edit, :new],
+      defaults: { format: :json }
+
+Se genera el controlador
+
+    $ rails g controller usuarios --no-controller-specs
+
+Se genera el serializador
+
+    $ rails g serializer Usuario
