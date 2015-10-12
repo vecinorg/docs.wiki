@@ -9,3 +9,5 @@
 # Metodologías de Trabajo
 
 [Scrum](https://github.com/vecinorg/docs/wiki/Scrum)
+
+[Git Workflow](https://github.com/vecinorg/docs/wiki/Git-Workflow)
