@@ -1,6 +1,10 @@
+# Contenido
+
+  * [Comandos útiles](https://github.com/vecinorg/docs/wiki/Ionic-comandos-utiles)
+
 # Instalación Ionic
 
-Se debe tener instalado [node.js]() y [gulpd]()
+Se debe tener instalado [node.js]() y [gulp]()
 
     $ npm install -g cordova ionic
 
