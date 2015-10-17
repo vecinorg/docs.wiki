@@ -50,12 +50,12 @@ menú no está desplegado, en este caso, el botón de menú y la vista del estad
 
           <ion-list>
 
-            <ion-item class="item-icon-left" menu-close ui-sref="nuevaSesion">
+            <ion-item class="item-icon-left" cerrar-menu ui-sref="nuevaSesion">
               <i class="icon ion-log-in"></i>
               Iniciar Sesión
             </ion-item>
 
-            <ion-item class="item-icon-left" menu-close ui-sref="nuevoUsuario">
+            <ion-item class="item-icon-left" cerrar-menu ui-sref="nuevoUsuario">
               <i class="icon ion-person-add"></i>
               Registrarse
             </ion-item>
@@ -79,6 +79,37 @@ menú no está desplegado, en este caso, el botón de menú y la vista del estad
 
     </ion-side-menus>
 
+## Cerrar Menú
+
+La directiva `menu-close` utilizada por defecto por Ionic para cerrar el
+menú lateral cuando se escoge una opción elimina el historial de
+navegación por lo que luego no podremos volver atrás.  
+
+Para solucionar este problema escribimos en `www/js/directivas.js` la
+directiva `cerrar-menu`, la cual tiene la misma funcionalidad que
+`menu-close` pero no borra el historial de navegación.  
+
+    app.directive('cerrarMenu', ['$ionicHistory', function($ionicHistory) {
+      return {
+        restrict: 'AC',
+        link: function($scope, $element) {
+          $element.bind('click', function() {
+            var sideMenuCtrl = $element.inheritedData('$ionSideMenusController');
+            if (sideMenuCtrl) {
+              $ionicHistory.nextViewOptions({
+                historyRoot: false,
+                disableAnimate: true,
+                expire: 300
+              });
+              sideMenuCtrl.close();
+            }
+          });
+        }
+      };
+    }]);
+
+## Desplegar Menú
+
 Para desplegar el menú utilizando el botón, tenemos que agregar la
 función `toggleLeft` a las funciones globales de la aplicación en
 `js/app.js`  
@@ -97,3 +128,6 @@ función `toggleLeft` a las funciones globales de la aplicación en
 
   * [ion-side-menus](http://ionicframework.com/docs/api/directive/ionSideMenus/)
   * [ionic-starter-sidemenu](https://github.com/driftyco/ionic-starter-sidemenu)
+  * [ionic history](http://ionicframework.com/docs/api/service/$ionicHistory/)
+  * [menu-close](http://ionicframework.com/docs/api/directive/menuClose/)
+  * [history stack using side menu](http://stackoverflow.com/questions/28646894/ionic-history-stack-when-using-side-menu-and-tabs)
