@@ -1,6 +1,9 @@
 # Contenido
 
   * [Comandos útiles](https://github.com/vecinorg/docs/wiki/Ionic-comandos-utiles)
+  * [Menú Lateral](https://github.com/vecinorg/docs/wiki/Menu-Lateral-Ionic)
+  * [Autenticación](https://github.com/vecinorg/docs/wiki/Autenticacion-Ionic)
+  * [Recursos](https://github.com/vecinorg/docs/wiki/Recursos-Ionic)
 
 # Instalación Ionic
 
@@ -119,8 +122,3 @@ Para configurar servicios como analytics, deploy y notificaciones push.
 Para poder compartir la aplicación con el equipo de desarrollo
 
     $ ionic upload
-
-# Docs
-
-  * [Menú Lateral](https://github.com/vecinorg/docs/wiki/Menu-Lateral-Ionic)
-  * [Autenticación](https://github.com/vecinorg/docs/wiki/Autenticacion-Ionic)
