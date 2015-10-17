@@ -10,7 +10,7 @@ esté instalada la gema `devise` y si se va a utilizar la funcionalidad
 de autenticación por medio de proveedores, también `omniauth`.  
 
     gem 'devise_token_auth', '0.1.31'
-    gem 'devise', '3.5.2'
+    gem 'devise', '3.5.1'
     gem 'omniauth', '1.2.2'
 
 las gemas las instalamos con `bundle`
@@ -62,6 +62,67 @@ Luego de hacer las modificaciones aplicamos la migración para crear la tabla en
 
     $ rake db:migrate
 
+## Parámetros Adicionales
+
+Si para la creación o actualización de nuestros modelos utilizamos más parámetros que
+los que utiliza devise por defecto (email, password y
+password_confirmation), tenemos que decirle a devise cuáles son los
+parámetros adicionales para que los pueda pasar al modelo. Esto lo
+hacemos con un filtro en `app/controllers/application_controller.rb`.  
+
+    before_action :configurar_parametros_permitidos, if: :devise_controller?
+
+    protected
+
+      def configurar_parametros_permitidos
+        devise_parameter_sanitizer.for(:sign_up) << :nombre
+        devise_parameter_sanitizer.for(:sign_up) << :imagen
+        devise_parameter_sanitizer.for(:sign_up) << :celular
+        devise_parameter_sanitizer.for(:account_update) << :nombre
+        devise_parameter_sanitizer.for(:account_update) << :imagen
+        devise_parameter_sanitizer.for(:account_update) << :celular
+      end
+
+## API devise_token_auth
+
+Esta gema nos proporciona las siguientes rutas
+
+|Método|Ruta|Descripción|
+|:---:|:---|:---|
+|POST|/auth|Crea un usuario y envía correo de confirmación. Los parámetros
+por defecto son `email`, `password` y `password_confirmation`. Se pueden
+agregar más parámetros usando
+[`devise_parameter_sanitizer`](https://github.com/plataformatec/devise#strong-parameters)|
+|DELETE|/auth|Borra el usuario identificado por el `uid` y `auth_token`|
+|PUT|/auth|Actualiza una cuenta. Los parámetros por defecto son
+`password` y `password_confirmation`. Se pueden agregar más parámetros
+usando [`devise_parameter_sanitizer`](https://github.com/plataformatec/devise#strong-parameters). Con `config.check_current_password_before_update` se especifica si se solicita la clave actual antes de editar todos los atributos o solo la clave.|
+|POST|/auth/sign_in|Autenticación con Email, acepta los parámetros
+`email` y `password`. Devuelve el Usuario autenticado en JSON|
+|DELETE|/auth/sign_out|Finaliza la sesión del usuario actual invalidando
+el token de autenticación|
+|GET|/auth/validate_token|Valida el token del usuario, acepta como
+parámetros `**uid**` y `**access-token**`|
+|POST|/auth/password|Envía un correo de confirmación de cambio de
+contraseña. Recibe como parámetros `**email**` y `**redirect_url**`, que
+es la url a la que se redirige luego de visitar el link del correo|
+|PUT|/auth/password|Cambia la contraseña del usuario, acepta
+`**password**` y `**password_confirmation**`. Esta ruta es válida sólo
+para usuarios registrados por correo. También revisa
+`**current_password**` si `config.check_current_password_before_update`
+no es falso (lo es por defecto)|
+|GET|/auth/password/edit|Verifica usuario utilizando
+`password_reset_token`. Es el destino de la URL de los correos de
+confirmación de cambio de contraseña|
+
+### Pruebas
+
+Creamos el archivo en el que vamos a escribir las pruebas de integración de la gema:  
+
+    $ touch spec/requests/auth_spec.rb
+
+Y escribimos las pruebas para las diferentes rutas
+
 ## Métodos Controladores
 
 Esta gema permite acceder a los siguientes helpers de devise:  
@@ -93,3 +154,6 @@ error con estado `401`.
 En este caso se utiliza para la autenticación el modelo Usuario, por lo
 que el método generado por devise_token_auth es `current_usuario`.  
 
+# Más info
+
+  * [Devise Strong Parameters](https://github.com/plataformatec/devise#strong-parameters)
