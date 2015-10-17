@@ -28,12 +28,14 @@ index.
 ## Configuración
 
 En `www/js/app.js` agregamos la configuración necesaria para el
-funcionamiento de `ng-token-auth`, que este caso es el `apiUrl`.  
+funcionamiento de `ng-token-auth`, que este caso es el `apiUrl` y
+`storage`.  
 
     /// ng-token-auth
     .config(function($authProvider) {
       $authProvider.configure({
         apiUrl: 'https://api-busumer.herokuapp.com',
+        storage: 'localStorage'
       })
     })
 
