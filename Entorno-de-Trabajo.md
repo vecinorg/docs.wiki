@@ -1,9 +1,3 @@
-# Dependencias
-
-    $ sudo apt-get install g++
-    $ sudo apt-get install zlib1g-dev
-    $ sudo gem install graphviz
-
 # Editor de Texto
 
 Utilizamos [janus](https://github.com/carlhuda/janus), una distribución de [vim](). Primero tenemos que instalar vim  
@@ -12,6 +6,10 @@ Utilizamos [janus](https://github.com/carlhuda/janus), una distribución de [vim
     $ curl -L https://bit.ly/janus-bootstrap | bash
 
 # Rails
+
+## Dependencias
+
+    $ sudo gem install graphviz
 
 ## Ruby con rvm
 
@@ -29,6 +27,11 @@ Para trabajar en rails
 también se debe instalar sin sudo en la carpeta de la aplicación
 
 # Ionic
+
+## Dependencias
+
+    $ sudo apt-get install g++
+    $ sudo apt-get install zlib1g-dev
 
 ## Nodejs
 
@@ -59,4 +62,8 @@ Framework para el desarrollo de aplicaciones híbridas
 
     $ sudo npm install -g ionic
 
+# Heroku
 
+heroku toolbelt
+
+    $ wget -O- https://toolbelt.heroku.com/install-ubuntu.sh | sh
