@@ -39,6 +39,13 @@ repositorio, y este puede revisar la solicitud desde la interfaz web,
 por medio de la cual puede interactuar con el equipo de desarrollo antes
 de integrar los cambios a la rama `master`.  
 
+#### Pull Request no se puede integrar
+
+Si por algún motivo el Pull Request no se puede integrar con la
+`master`, se hacen comentarios sobre el código y se interactúa con el
+equipo de desarrollo, para que se modifique el código hasta que se pueda
+integrar al `master`.  
+
 Una vez se ha decidido aceptar la solicitud, el administrador del
 repositorio puede integrar el nuevo código a la rama `master` utilizando
 el botón **Merge**.  
