@@ -40,15 +40,21 @@ Instalamos [node.js](https://nodejs.org/en/download/package-manager/)
     $ curl --silent --location https://deb.nodesource.com/setup_4.x | sudo bash -
     $ sudo apt-get install --yes nodejs
 
+## Bower
+
+Instalamos [Bower](http://bower.io/)  
+
+    $ sudo npm install -g bower
+
 ## Gulp
 
-Instalamos [Gulp]()
+Instalamos [Gulp]()  
 
     $ sudo npm install -g gulp
 
 ## Sass
 
-Instalamos [node Sass]()
+Instalamos [node Sass]()  
 
     $ sudo npm install -g node-sass
 
@@ -64,6 +70,6 @@ Framework para el desarrollo de aplicaciones híbridas
 
 # Heroku
 
-heroku toolbelt
+heroku toolbelt  
 
     $ wget -O- https://toolbelt.heroku.com/install-ubuntu.sh | sh
