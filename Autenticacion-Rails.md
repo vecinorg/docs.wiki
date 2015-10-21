@@ -89,31 +89,15 @@ Esta gema nos proporciona las siguientes rutas
 
 |Método|Ruta|Descripción|
 |:---:|:---|:---|
-|POST|/auth|Crea un usuario y envía correo de confirmación. Los parámetros
-por defecto son `email`, `password` y `password_confirmation`. Se pueden
-agregar más parámetros usando
-[`devise_parameter_sanitizer`](https://github.com/plataformatec/devise#strong-parameters)|
+|POST|/auth|Crea un usuario y envía correo de confirmación. Los parámetros por defecto son `email`, `password` y `password_confirmation`. Se pueden agregar más parámetros usando [`devise_parameter_sanitizer`](https://github.com/plataformatec/devise#strong-parameters)|
 |DELETE|/auth|Borra el usuario identificado por el `uid` y `auth_token`|
-|PUT|/auth|Actualiza una cuenta. Los parámetros por defecto son
-`password` y `password_confirmation`. Se pueden agregar más parámetros
-usando [`devise_parameter_sanitizer`](https://github.com/plataformatec/devise#strong-parameters). Con `config.check_current_password_before_update` se especifica si se solicita la clave actual antes de editar todos los atributos o solo la clave.|
-|POST|/auth/sign_in|Autenticación con Email, acepta los parámetros
-`email` y `password`. Devuelve el Usuario autenticado en JSON|
-|DELETE|/auth/sign_out|Finaliza la sesión del usuario actual invalidando
-el token de autenticación|
-|GET|/auth/validate_token|Valida el token del usuario, acepta como
-parámetros `**uid**` y `**access-token**`|
-|POST|/auth/password|Envía un correo de confirmación de cambio de
-contraseña. Recibe como parámetros `**email**` y `**redirect_url**`, que
-es la url a la que se redirige luego de visitar el link del correo|
-|PUT|/auth/password|Cambia la contraseña del usuario, acepta
-`**password**` y `**password_confirmation**`. Esta ruta es válida sólo
-para usuarios registrados por correo. También revisa
-`**current_password**` si `config.check_current_password_before_update`
-no es falso (lo es por defecto)|
-|GET|/auth/password/edit|Verifica usuario utilizando
-`password_reset_token`. Es el destino de la URL de los correos de
-confirmación de cambio de contraseña|
+|PUT|/auth|Actualiza una cuenta. Los parámetros por defecto son `password` y `password_confirmation`. Se pueden agregar más parámetros usando [`devise_parameter_sanitizer`](https://github.com/plataformatec/devise#strong-parameters). Con `config.check_current_password_before_update` se especifica si se solicita la clave actual antes de editar todos los atributos o solo la clave.|
+|POST|/auth/sign_in|Autenticación con Email, acepta los parámetros `email` y `password`. Devuelve el Usuario autenticado en JSON|
+|DELETE|/auth/sign_out|Finaliza la sesión del usuario actual invalidando el token de autenticación|
+|GET|/auth/validate_token|Valida el token del usuario, acepta como parámetros `**uid**` y `**access-token**`|
+|POST|/auth/password|Envía un correo de confirmación de cambio de contraseña. Recibe como parámetros `**email**` y `**redirect_url**`, que es la url a la que se redirige luego de visitar el link del correo|
+|PUT|/auth/password|Cambia la contraseña del usuario, acepta `**password**` y `**password_confirmation**`. Esta ruta es válida sólo para usuarios registrados por correo. También revisa `**current_password**` si `config.check_current_password_before_update` no es falso (lo es por defecto)|
+|GET|/auth/password/edit|Verifica usuario utilizando `password_reset_token`. Es el destino de la URL de los correos de confirmación de cambio de contraseña|
 
 ### Pruebas
 
