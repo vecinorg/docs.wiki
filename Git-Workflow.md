@@ -85,3 +85,6 @@ Ahora el equipo de desarrollo actualiza sus repositorios locales
     $ git pull
 
 
+# Info
+
+  * [a successful git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
