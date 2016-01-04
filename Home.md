@@ -16,7 +16,6 @@
 
 # Proyectos
 
-[vecino]
+[vecino](https://github.com/vecinorg/docs/wiki/vecino)
 
-[loneros]
-
+[loneros](https://github.com/vecinorg/docs/wiki/loneros)
