@@ -1,7 +1,7 @@
 # Características del producto y beneficios
 ## Objetivo: Explicar qué es el producto y porque la  gente va a comprarlo y usarlo.
 
-### ¿Cuál problema o necesidad estas resolviendo??
+### ¿Cuál problema o necesidad estas resolviendo?
 
 ¿Cuál piensas que es el principal dolor para tus clientes?
 
