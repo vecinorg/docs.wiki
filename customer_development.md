@@ -1,4 +1,7 @@
 # Fase 1
+
+Los briefs de las hipotesis proveen el detalle, pero se mantienen cortos y van al grano, con la suficiente claridad con el fin de asegurar que todos los miembros del equipo entiendan su significado. Ningún brief debe contener mas de dos paginas, y como regla, las viñetas son mas útiles que los párrafos e incluso que las oraciones.
+
 [Brief Tamaño del mercado](https://github.com/vecinorg/docs/wiki/brief_tamaño_mercado)
 
 [Brief Vision del producto](https://github.com/vecinorg/docs/wiki/brief_vision_producto)
