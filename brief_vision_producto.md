@@ -56,7 +56,7 @@ _Distribuidor_
 | 30/12/2015     | - Entrega de la primera versión del PMV (App Android para compradores en la Play Store)|
 || - Registro|
 || - Gestion de productos|
-|| - Canal comunicación loneros?|
+|| - Canal comunicación loneros|
 || - Ver historial de ventas|
 || - Editar información de perfil|
 || - Buscar productos|
