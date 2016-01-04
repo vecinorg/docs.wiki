@@ -6,12 +6,12 @@
 **¿Cuál es la visión a largo plazo de la compañía?**
 
 Loneros será una plataforma de intercambio comercial entre fabricantes, sus proveedores y clientes distribuidores.
-Nuestros clientes podrán publicar sus productos, hacer compras y gestionar sus pedidos a través de la aplicación con una promesa de abrir sus canales de venta hacia nuevos segmentos de clientes. Para nuestro segmento de clientes distribuidor la aplicación ofrecerá los productos directamente del fabricante, fortaleciendo así su modelo de Negocios. 
-Laneros será utilizado por nuestros usuarios como herramienta para fortalecer sus vínculos comerciales con sus clientes, y socios claves.  
+Nuestros clientes podrán publicar sus productos, hacer compras y gestionar sus pedidos a través de la aplicación con una promesa de abrir sus canales de venta hacia nuevos segmentos de clientes. Para nuestro segmento de clientes distribuidor la aplicación ofrecerá los productos directamente del fabricante, fortaleciendo así su modelo de negocios. 
+Loneros será utilizado por nuestros usuarios como herramienta para fortalecer sus vínculos comerciales con sus clientes, y socios claves.  
 
 **¿Qué es lo que se quiere cambiar o resolver en ultima instancia?**
 
-Las formas tradicionales del intercambio comercial de los fabricantes con sus clientes y proveedores.
+Las formas tradicionales de intercambio comercial entre los fabricantes, sus clientes y proveedores.
 
 **¿Vas a lograr esto con una serie de productos?**
 
@@ -19,7 +19,7 @@ Uno solo.
 
 **¿Cómo te expandes a mercados adyacentes?**
 
-Aumentando los tipos de productos ofertados dentro de la plataforma. (Fabricantes de toda clase de productos podrán utilizar la herramienta tecnológica 
+Aumentando los tipos de productos ofertados dentro de la plataforma. (Fabricantes de toda clase de productos podrán utilizar la herramienta tecnológica) 
 
 **¿Necesitas que las personas cambien su comportamiento?**
 
@@ -27,7 +27,7 @@ Las personas deben empezar a pensar en que pueden hacer uso de aplicaciones web/
 
 **¿Cómo será el mundo 3 años o 5 años después de que llegues al mercado?**
 
-Laneros será utilizado por fabricantes, proveedores y distribuidores del todo el mundo para realizar actividades comerciales promoviendo un modelo de comercio descentralizado. 
+Un mundo en el que nadie tendrá que viajar a otra ciudad a buscar suerte a la hora de comprar sus productos a fabricantes y un mundo donde estos últimos no tengan que salir de casa a ofrecer su mercancía. Loneros sera el lugar donde confluyan fabricantes/proveedores y distribuidores cuyo interés sea el de vender y comprar productos directamente de fabrica.
 
 **Visión del producto**
 
@@ -35,29 +35,28 @@ Narración corta de la visión a largo plazo en viñetas
 
 _Fabricante_
 
-- Los fabricantes no cuentan con un canal de ventas por internet limitando así su canal de ventas a un pequeño grupo de clientes. 
-- Creemos que podemos desarrollar una aplicación móvil que le permita al fabricante ofrecer sus productos para ser encontrados por potenciales compradores
-- Esta aplicación le permitirá ofrecer sus productos y recibir pedidos.  
-- Millones de fabricas utilizaran Loneros
-
+- Los fabricantes no cuentan con un canal de ventas por internet, limitando así sus ventas a un pequeño grupo de clientes. 
+- Creemos que podemos desarrollar una aplicación web/móvil que le permita al fabricante ofrecer sus productos en internet.
+- Esta aplicación le permitirá a los fabricantes presentar sus productos y recibir pedidos. 
+- Los fabricantes incorporaran a sus actividades del día a día la gestión de sus productos y pedidos en la app.
+- Miles de fabricantes utilizarán Loneros como su principal canal de ventas.
 
 _Distribuidor_
 
 - Los distribuidores no cuentan con una oferta de fabricantes directos como los proveedores de sus productos.
-- Creemos que podemos desarrollar una aplicación móvil que le permita al distribuidor encontrar productos directamente del fabricante.
+- Creemos que podemos desarrollar una aplicación web/móvil que le permita al distribuidor encontrar fabricantes según sus necesidades.
 - El distribuidor encontrará productos ofrecidos directamente por los fabricantes a través de la aplicación.
-- Escogerá los productos que desee comprar y realiza el pedido al fabricante quien procederá a realizar el despacho.
-- Miles de Distribuidores utilizaran Loneros como actividad clave dentro de su modelo de negocios    
-
+- Escogerá los productos que desee comprar y realizará el pedido al fabricante, quien procederá a realizar el despacho.
+- Miles de distribuidores utilizarán Loneros como actividad clave dentro de su modelo de negocio.    
 
 ### Fecha de entrega de la primera versión del PMV
 
 | **Fecha**        | **Producto/Mejoras**|
 | ------------- |:-------------|
-| 09/11/2015     | - Entrega de la primera versión del PMV (App Android para compradores en la Play Store)|
+| 30/12/2015     | - Entrega de la primera versión del PMV (App Android para compradores en la Play Store)|
 || - Registro|
 || - Gestion de productos|
-|| - Canal comunicación loneros|
+|| - Canal comunicación loneros?|
 || - Ver historial de ventas|
 || - Editar información de perfil|
 || - Buscar productos|
@@ -65,9 +64,9 @@ _Distribuidor_
 || - Sistema de calificación|
 || - Ver información de productos|
 || - Ver información del fabricante|
-|16/11/2015| Aplicación nativa para compradores IOS en AppStore|
-|23/11/2015| Primeras Mejoras Value Proposition, sistema de entregas programadas|
-|30/11/2015| Sistema de pagos (Tarjeta débito, crédito, PayPal)|
+|??????| Aplicación nativa para compradores IOS en AppStore?|
+|??????| Primeras Mejoras Value Proposition, sistema de entregas programadas?|
+|??????| Sistema de pagos (Tarjeta débito, crédito, PayPal)?|
 
 ### Estrategia del producto a largo plazo
 
@@ -89,17 +88,14 @@ Si, a través de los siguientes mecanismos:
 
 _Fabricantes_
 
-- Nuevos oportunidades de negocios (mas clientes)
-- Suscripciones
-- Cuentas de usuario
-- Estadísticas sobre sus ventas e Información del Mercado 
+- Suscripción
+- Estadísticas sobre sus ventas.
+- Infogramas o información estadística sobre sus acciones y las respuestas del mercado(ej. determinado tipo de productos produce mejores rendimientos cuando es presentado en determinado día a determinada hora)
 
 _Distribuidores_
 
-- Nuevos oportunidades de negocios (mas proveedores)
-- Suscripciones
-- Cuentas de usuario
-- Estadísticas sobre sus ventas e Información del Mercado 
+- Suscripción
+- Estadísticas sobre sus compras.
 
 **¿Puedes generar márgenes brutos de ganancia altos?**
 
@@ -112,7 +108,6 @@ Si, el voz a voz.
 **Liste unas mejoras anticipadas del producto para 18 meses**
 
 - Sistemas de pago
-- Sistema de entregas programadas
 - Sistema de promociones
 - Sistema de suscripciones
 - Sistema de puntos 
@@ -120,7 +115,6 @@ Si, el voz a voz.
 **Liste las mejoras claves a ejecutar rápidamente**
 
 - Sistemas de pago
-- Sistema de entregas programadas
 
 ### Experimentos
 
