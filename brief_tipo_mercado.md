@@ -82,7 +82,7 @@ Mercado enfocado en textiles
 
 Por que se enfocan en segmentos de mercados mas grandes 
 
-**Cuanto tiempo te tomara hacer crecer tu mercado a un tamaño suficiente? Cual es este tamaño? **
+**Cuanto tiempo te tomara hacer crecer tu mercado a un tamaño suficiente? Cual es este tamaño?**
 
 - 12 meses 
 - 1000 Usuarios utilizando usualmente la aplicación 
