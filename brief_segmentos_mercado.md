@@ -8,8 +8,8 @@
 
 |Segmentos de mercado|	Problema 
 |:----------|:-----------|
-|Fabricantes| 	Visión|  
-|Distribuidores| Activo 
+|Fabricantes| 	Pasivo (Tienen un problema pero no están motivados o conscientes de la oportunidad del cambio)|  
+|Distribuidores| Activo (Reconocen el problema e incluso han buscado una solución, sin mayor esfuerzo)
 
 ### Define los tipos de clientes
 
