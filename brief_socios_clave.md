@@ -7,3 +7,11 @@
 - Proveedores Claves (Outsourcing, Hosting)
 
 ### Lista tus Socios Objetivo 
+
+|Nombre Socio|Objetivo|Servicio, capacidad o producto que entregan|Servicio, capacidad o producto que reciben|
+|:---------|:----------|:-------------|:--------------|
+|Pagos online|Tpaga|Pagos online|Dinero|
+|Contabilidad|Contadores|Servicio contabilidad|Dinero|
+|Leyes|Abogados|Servicio abogado|Dinero|
+|Hosting|heroku, bluehost|Hosting|Dinero|
+|Ads, PPC|Facebook, Google|Tráfico|Dinero|
