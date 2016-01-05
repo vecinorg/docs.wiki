@@ -2,7 +2,7 @@
 
 ## Objetivo: desarrollar las hipótesis de los canales de distribución
 
-**¿Cuáles son los canales que van a utilizar tus clientes para adquirir tu producto?**
+###¿Cuáles son los canales que van a utilizar tus clientes para adquirir tu producto?
 
 **_Fabricante_** 
 
