@@ -174,16 +174,8 @@ _Motivaciones_
 
 **Mapa de influencia web**
 
-		 	 
-		 	 
-		 	 
-		 	 
-		 	 
-		 	 
-		 	 
-		 	 
-
-
+Pendiente		 	 
+		
 ### Experimentos
 
 - Diseño de encuestas para personas que cumplan con los arquetipos definidos en el documento, con el fin de validarlos.
