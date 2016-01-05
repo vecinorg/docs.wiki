@@ -29,7 +29,7 @@ Distribuidores y fabricantes.
 
 |Clientes/Segmentos de mercado|	Distribuidores | 	Fabricantes
 |:----------|:------------|:-----------------| 
-|Influenciadores|	Televisión, radio, redes sociales, celebridades, otras personas, publicidad|	Gremios, federaciones, competencia, proveedores, redes sociales, otras personas.|
+|Influenciadores| Radio, redes sociales, otras personas, publicidad, fabricantes|	Gremios, federaciones, competencia, proveedores y distribuidores, redes sociales, otras personas.|
 |Recomendadores|	Otras personas, blogs, comunidades especificas, publicidad|	Socios, colegas|
 |Compradores|	Distribuidor |	Dueños|
 Toma la decisión|	Distribuidor |	Dueños|
