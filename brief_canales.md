@@ -6,15 +6,15 @@
 
 **_Fabricante_** 
 
-•	Tiendas de aplicaciones móviles (Android, Apple)
-•	Pagina propia
-•	Ventas Directas 
+- Tiendas de aplicaciones móviles (Android, Apple)
+- Pagina propia
+- Ventas Directas 
 
 **_Distribuidor_** 
 
-•	Tiendas de aplicaciones móviles (Android, Apple)
-•	Pagina propia
-•	Ventas Directas 
+- Tiendas de aplicaciones móviles (Android, Apple)
+- Pagina propia
+- Ventas Directas 
 
 ### Dibuja el diagrama del canal de distribución
 
