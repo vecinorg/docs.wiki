@@ -4,13 +4,13 @@
 
 **¿Cuáles son los canales que van a utilizar tus clientes para adquirir tu producto?**
 
-_Fabricante_ 
+**_Fabricante_** 
 
 •	Tiendas de aplicaciones móviles (Android, Apple)
 •	Pagina propia
 •	Ventas Directas 
 
-_Distribuidor_ 
+**_Distribuidor_** 
 
 •	Tiendas de aplicaciones móviles (Android, Apple)
 •	Pagina propia
@@ -20,7 +20,7 @@ _Distribuidor_
 
 **¿Cuánto te va a costar la utilización del canal de distribución (gastos directos o descuentos hechos por el canal)?**
 
-_App_
+**_App_**
 
 Tiendas de aplicaciones móviles
 
@@ -31,7 +31,7 @@ Hosting de la pagina web
 
 - Hosting (30 USD/año)
 
-_Establecimientos comerciales_
+**_Establecimientos comerciales_**
 
 Fuerza de ventas directa
 - Vendedor independiente (comisiones) 
