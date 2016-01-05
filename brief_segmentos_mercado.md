@@ -57,100 +57,120 @@ Toma la decisión|	Distribuidor |	Dueños|
 
 ### Dibuja los arquetipos de los clientes
 
-_Joan Paul_ 
+**_Joan Paul_**
 
 Dueño de una Fabrica
+
 Hombre/Mujer
+
 35 – 55 años
+
 Casado
+
 20.000.000 a 50.000.000 de ingresos mensuales
+
 Es un usuario conectado a internet a través de el computador 
 
 _Rasgos_
 
-•	Está conectado a internet por pequeños intervalos de tiempo a traves de su laptop 
-•	Valora el tiempo 
-•	Su tiempo lo dedica a vigilar los diferentes procesos de producción de la ropa 
-•	Vende su mercancia a viejos clientes y en madrugones 
-•	Es importante contar con muchos modelos en su ropa por eso el proceso de diseño es importante para el. 
+- Está conectado a internet por pequeños intervalos de tiempo a traves de su laptop 
+- Valora el tiempo 
+- Su tiempo lo dedica a vigilar los diferentes procesos de producción de la ropa 
+- Vende su mercancia a viejos clientes y en madrugones 
+- Es importante contar con muchos modelos en su ropa por eso el proceso de diseño es importante para el. 
 
 _Dolores_
 
-•	No cuenta con un sistema de ventas online lo que no le permite contar con mas clientes 
-•	No cuenta con el tiempo suficiente para poder realizar las tareas de ventas online 
+- No cuenta con un sistema de ventas online lo que no le permite contar con mas clientes 
+- No cuenta con el tiempo suficiente para poder realizar las tareas de ventas online 
 
 _Motivaciones_
-•	Dar a conocer su marca 
-•	Vender Mas 
-•	Tener más tiempo 
 
-_Alvaro Andres Distribuidor_ 
+- Dar a conocer su marca 
+- Vender Mas 
+- Tener más tiempo 
+
+**_Alvaro Andres Distribuidor_**
 
 Hombre/Mujer 
+
 No es profesional
+
 25 – 60 años
+
 Soltero/Casado 
+
 Ingresos medios 
+
 Utiliza herramientas tecnológicas para sus ventas 
 
 _Dolores_
 
-•	Encontrar Proveedores 
-•	No tener sistema de gestión para su negocio 
-•	Baja en ventas
+- Encontrar Proveedores 
+- No tener sistema de gestión para su negocio 
+- Baja en ventas
 
 _Motivaciones_
 
-•	Aumento en ventas
-•	Mejor atención a sus clientes
+- Aumento en ventas
+- Mejor atención a sus clientes
 
 ### Dibuja un día en la vida del cliente –antes de usar tu producto y después
 
-_Joan Pual el fabricante_ 
+**_Joan Pual el fabricante_**
 
 1 horas al día accede a redes sociales
+
 0,5 hora a a  accede a su correo electrónico
+
 2 horas al día se transporta
+
 48 horas a la semana trabaja
+
 1 hora al día intercambiando mensajes con amigos (whatsapp)
 
 
-_Alvaro Andres el distribuidor_ 
+**_Alvaro Andres el distribuidor_**
 
 
 3 horas al día accede a redes sociales
+
 1 hora a a  accede a su correo electrónico
+
 1 horas al día se transporta
+
 48 horas a la semana trabaja
+
 2 hora al día intercambiando mensajes con amigos (whatsapp)
 
 
 ### Dibuja los mapas de influencia de los consumidores y organizacionales
 
 **Lista aquellos que podrían influenciar la decisión de compra de los clientes**
+
 **Considera la influencia del producto en su vida**
 
-_Fabricante (Joan)_
+**_Fabricante (Joan)_**
 
-•	Televisión, Radio
-•	Redes sociales
-•	Familia
-•	Amigos 
-•	Colegas
-•	Socios
-•	Competencia
-•	Gremios
-•	Proveedores
+- Televisión, Radio
+- Redes sociales
+- Familia
+- Amigos 
+- Colegas
+- Socios
+- Competencia
+- Gremios
+- Proveedores
 
-_Dueños de tienda_
+**_Dueños de tienda_**
 
-•	Televisión, Radio
-•	Redes sociales
-•	Familia
-•	Amigos 
-•	Colegas
-•	Competencia 
-•	Proveedores 
+- Televisión, Radio
+- Redes sociales
+- Familia
+- Amigos 
+- Colegas
+- Competencia 
+- Proveedores 
 
 **Mapa de influencia web**
 
@@ -165,4 +185,5 @@ _Dueños de tienda_
 
 
 ### Experimentos
+
 - Diseño de encuestas para personas que cumplan con los arquetipos definidos en el documento, con el fin de validarlos.
