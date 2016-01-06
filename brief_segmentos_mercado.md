@@ -77,17 +77,17 @@ _Rasgos_
 - Valora el tiempo 
 - Su tiempo lo dedica a vigilar los diferentes procesos de producción de la ropa 
 - Vende su mercancia a viejos clientes y en madrugones 
-- Es importante contar con muchos modelos en su ropa, por eso el proceso de diseño es importante para el. 
+- Es importante contar con muchos modelos en su ropa, por eso el proceso de diseño es importante para él. 
 
 _Dolores_
 
-- No cuenta con un sistema de ventas online lo que no le permite contar con mas clientes 
-- No cuenta con el tiempo suficiente para poder realizar las tareas de ventas online 
+- No cuenta con un sistema de ventas online lo que no le permite contar con más clientes. 
+- No cuenta con el tiempo suficiente para poder realizar las tareas de ventas online.
 
 _Motivaciones_
 
 - Dar a conocer su marca 
-- Vender Mas 
+- Vender más 
 - Tener más tiempo 
 
 **_Alvaro Andres Distribuidor_**
@@ -143,6 +143,7 @@ _Motivaciones_
 
 2 hora al día intercambiando mensajes con amigos (whatsapp)
 
+Falta el despues de que aparezca nuestro producto o servicio !!!
 
 ### Dibuja los mapas de influencia de los consumidores y organizacionales
 
