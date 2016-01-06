@@ -29,13 +29,13 @@ Distribuidores y fabricantes.
 
 |Clientes/Segmentos de mercado|	Distribuidores | 	Fabricantes
 |:----------|:------------|:-----------------| 
-|Influenciadores| Radio, redes sociales, otras personas, publicidad, fabricantes|	Gremios, federaciones, competencia, proveedores y distribuidores, redes sociales, otras personas.|
-|Recomendadores|	Otras personas, blogs, comunidades especificas, publicidad|	Socios, colegas|
-|Compradores|	Distribuidor |	Dueños|
-Toma la decisión|	Distribuidor |	Dueños|
+|Influenciadores|  Otros distribuidores, fabricantes (Earlyevangelists)|	Otros fabricantes, proveedores y distribuidores (Earlyevangelists)|
+|Recomendadores| Otro distribuidor, fabricantes, gremios| Otro fabricante, distribuidores, gremios|
+|Compradores|	Distribuidor |	Dueños de fabricas|
+|Toma la decisión|	Distribuidor |	Dueños de fabricas|
 |Saboteadores|	Otras personas|	Dueños, socios y colegas|
 |Tiene presupuesto|	Si|	Si|
-|Necesita aprobación|	No|	No
+|Necesita aprobación|	No|	No|
 
 ### ¿Cuáles son los deseos y necesidades del cliente?
 
