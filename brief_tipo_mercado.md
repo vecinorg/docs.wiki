@@ -7,7 +7,7 @@ Si
 
 **Quieres clonar un mercado ya existente?**
 
-Si, hay emprendimientos fuera del país. 
+No
 
 **Necesitas re-definir un mercado?**
 
@@ -23,16 +23,16 @@ Si, los fabricantes y distribuidores hacen transacciones comerciales
 
 **Es un remplazo de algo que ya existe?**
 
-Si, De las transacciones comerciales que se hacen en vivo, de aquellas realizadas por páginas WEB y de aquellas realizadas por teléfono entre otras. 
+Si, es un reemplazo de las transacciones comerciales que se hacen en personalmente, de aquellas realizadas por páginas web y de aquellas realizadas por teléfono, whatsapp, entre otras.
 
 **Es tu producto una variante de algo ya existente pero que puede ser convertido en algo totalmente nuevo?**
 
 Si, al agregar nuevas características al proceso de intercambio comercial el servicio se vuelve algo totalmente nuevo 
-Posicionándose en un Mercado Existente
+,posicionándose en un mercado existente.
 
 **Define la base de la competencia?**
 
-Contar con muchos usuarios 
+Contar con muchos clientes a un lado del mercado multilateral para atraer a los otros.
 
 **Quien está guiando el mercado existente?**
 
@@ -44,43 +44,43 @@ Si, también queremos que entren a participar los proveedores de los fabricantes
 
 ### Posicionándote en un mercado existente que quieres redefinir
 
-**Define la base de cómo vas a cambiar el Mercado?**
+**Define la base de cómo vas a cambiar el mercado?**
 
-Actualmente la búsqueda de clientes por parte de los fabricantes se hace de forma personal limitando así su capacidad de adquisición de nuevos clientes, con loneros los fabricantes tendrán la oportunidad de llegar a muchos distribuidores por medio de una plataforma tecnológica  
+Actualmente la búsqueda de clientes por parte de los fabricantes se hace de forma personal limitando así su capacidad de adquisición de nuevos clientes, con loneros los fabricantes tendrán la oportunidad de llegar a muchos distribuidores por medio de una plataforma tecnológica. El otro segmento contara con una herramienta que le permita alcanzar una gran cantidad de fabricantes, con sus productos y precios en su celular o computador.  
 
-**Quien está liderando el mercado existe que se pretende re-segmentar?**
+**Quien está liderando el mercado existente que se pretende re-segmentar?**
 
 - Eventos como el madrugón y aplicaciones como Mercado Libre y OLX 
-- Posicionándose en Nuevos Mercado (No aplica)
 
-**Como vas a crear tu mercado?**
-
-**Estima los costos de la creación de este nuevo Mercado?**
-
-Preguntas Literatura 
+Preguntas adicionales
 
 **De que mercados existentes vienen tus clientes?**
 
 - Mercado transacciones directas en madrugon 
 - Mercado compras online
-- Mercado de Visita a Clientes por parte del distribuidor o fabricante 
+- Mercado de visita a clientes por parte del distribuidor o fabricante 
 
 **Cuáles son las características únicas de los clientes que van a venir de estos mercados?**
-- Personas de Altos Ingresos 
-- Personas con Poco Tiempo 
+
+- Personas de altos ingresos 
+- Personas con poco tiempo 
 - Personas muy ocupadas 
 
 **Que necesidades imperiosas de los clientes no son cubiertas por el actual mercado?**
-- Aumentar capacidad de ventas 
-- Comodidad para realizar transacciones 
 
-**Que características irresistibles del productos van a hacer que estos clientes abandones sus actuales proveedores?**
+- Aumentar capacidad de ventas (Fabricantes)
+- Comodidad para realizar transacciones (Ambos)
+- Conocer mas fabricantes y sus productos (Distribuidores)
 
-Mercado enfocado en textiles 
+**Que características irresistibles del productos van a hacer que estos clientes abandonen sus actuales proveedores?**
+
+- Comodidad
+- Rapidez
+- Amplia oferta de fabricantes y distribuidores
 
 **Por qué las actuales compañías no han podido ofrecer esto?**
 
-Por que se enfocan en segmentos de mercados mas grandes 
+Por que se enfocan en segmentos de mercados más grandes 
 
 **Cuanto tiempo te tomara hacer crecer tu mercado a un tamaño suficiente? Cual es este tamaño?**
 
