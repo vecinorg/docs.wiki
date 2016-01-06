@@ -8,13 +8,11 @@
 
 - Tiendas de aplicaciones móviles (Android, Apple)
 - Pagina propia
-- Ventas Directas 
 
 **_Distribuidor_** 
 
 - Tiendas de aplicaciones móviles (Android, Apple)
 - Pagina propia
-- Ventas Directas 
 
 ### Dibuja el diagrama del canal de distribución
 
@@ -33,8 +31,6 @@ Hosting de la pagina web
 
 **_Establecimientos comerciales_**
 
-Fuerza de ventas directa
-- Vendedor independiente (comisiones) 
 
 **¿Hay costos indirectos relacionados con el canal?**
 
