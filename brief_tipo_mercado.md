@@ -32,7 +32,7 @@ Si, al agregar nuevas características al proceso de intercambio comercial el se
 
 **Define la base de la competencia?**
 
-Contar con muchos clientes a un lado del mercado multilateral para atraer a los otros.
+Pendiente
 
 **Quien está guiando el mercado existente?**
 
