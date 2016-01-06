@@ -29,32 +29,30 @@ Hosting de la pagina web
 
 - Hosting (30 USD/año)
 
-**_Establecimientos comerciales_**
-
-
 **¿Hay costos indirectos relacionados con el canal?**
 
-Si, debe existir un costo indirecto relacionado con el soporte del canal 
+No.
 
 **¿Qué mas es necesario para que los clientes compren o usen tu producto?**
 
 **¿Cómo van a adquirir tus clientes tus productos?**
 
-- La aplicación móvil se descarga a través de las tiendas de aplicaciones móviles.
-- A través de una visita del personal de loneros.
+- La aplicación móvil se descarga a través de las tiendas de aplicaciones móviles o a través de la pagina web de loneros.
 
 **¿Cuál es el ingreso neto después de los costos del canal?**
 
-Ingreso neto = 5% ventas – costo de adquisición de clientes
+Ingreso neto = Comisión 5% por venta – (Costo_canal_año/Numero de transacciones)
 
 ### ¿Es este un mercado multiplataforma? ¿Cómo vas a alcanzar cada uno de los segmentos?
 
-Si. Los Fabricantes y distribuidores a partir de las ventas directas y descargas de la APP  a través de las tiendas de aplicaciones móviles.
+|Segmento de mercado|Orden|Estrategia de alcance|
+|:-----------|:-----------:|:-------------------|
+|Fabricantes|1|A traves de visitas personales y campañas de marketing|
+|Distribuidores|2|A traves de campañas de marketing|
 
 ### Experimentos
 
 - Identificar quienes son establecimientos comerciales que van a pagar por la propuesta de valor, y estimar cuanto están dispuestos a pagar por el servicio. Finalmente validar si las hipótesis del modelo de ingresos tienen sentido.
-
 
 
 
