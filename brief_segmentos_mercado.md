@@ -77,7 +77,7 @@ _Rasgos_
 - Valora el tiempo 
 - Su tiempo lo dedica a vigilar los diferentes procesos de producción de la ropa 
 - Vende su mercancia a viejos clientes y en madrugones 
-- Es importante contar con muchos modelos en su ropa por eso el proceso de diseño es importante para el. 
+- Es importante contar con muchos modelos en su ropa, por eso el proceso de diseño es importante para el. 
 
 _Dolores_
 
